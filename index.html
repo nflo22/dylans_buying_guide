@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Men's Cashmere Crewneck — Secondhand Shopping Guide</title>
+<style>
+:root{
+  --ink:#202722;--muted:#68736b;--paper:#f7f6f1;--card:#fffefa;
+  --line:#dedfd6;--sage:#dfe8dc;--forest:#315443;--clay:#b36d4c;
+  --gold:#d7b875;--shadow:0 8px 24px rgba(30,42,34,.07);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Georgia,serif}
+a{color:var(--forest);text-underline-offset:3px}
+button,input{font:inherit}
+button{cursor:pointer}
+.wrap{max-width:1080px;margin:auto;padding:28px 22px 70px}
+.hero{background:#e8ede5;border:1px solid #d8e1d5;border-radius:22px;padding:34px 32px;position:relative;overflow:hidden}
+.eyebrow{font:700 11px/1.2 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--forest)}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.04;letter-spacing:-.035em;margin:14px 0 12px;max-width:700px}
+.hero p{max-width:680px;color:#4e5d53;margin:0;font-size:18px}
+.metrics{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.pill{font:600 12px Arial,sans-serif;border:1px solid #c7d3c5;background:#f8faf6;border-radius:99px;padding:8px 12px;color:#3c5545}
+.hero-mark{position:absolute;right:28px;bottom:-25px;font-size:145px;opacity:.13;transform:rotate(-12deg)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 28px}
+nav a{font:700 12px Arial,sans-serif;text-decoration:none;color:var(--forest);border:1px solid var(--line);background:var(--card);border-radius:99px;padding:9px 13px}
+h2{font-size:29px;line-height:1.15;letter-spacing:-.02em;margin:42px 0 8px}
+.intro{color:var(--muted);margin:0 0 18px;max-width:760px}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:18px 0}
+.search{flex:1;min-width:210px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:white}
+.filter{padding:10px 13px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+.card-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.number{font:700 11px Arial,sans-serif;letter-spacing:.12em;color:var(--clay)}
+h3{font-size:22px;line-height:1.2;margin:3px 0 0}
+.price{font:700 24px Arial,sans-serif;color:var(--forest);white-space:nowrap}
+.meta{font:12px Arial,sans-serif;color:var(--muted)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font:700 10px Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;background:#edf1e9;color:#405b48;padding:5px 8px;border-radius:99px}
+.tag.copper{background:#f4e9e2;color:#88543c}
+.card p{margin:0;color:#4d5850}
+.card h4{font:700 11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:7px 0 2px;color:var(--forest)}
+.card ul{margin:0;padding-left:19px;color:#4d5850}
+.card li{margin:3px 0}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.btn{display:inline-block;text-decoration:none;border-radius:9px;padding:10px 13px;font:700 12px Arial,sans-serif;border:1px solid var(--forest)}
+.btn.primary{background:var(--forest);color:white}
+.btn.secondary{background:transparent;color:var(--forest)}
+details{border-top:1px solid var(--line);padding-top:9px}
+summary{cursor:pointer;font:700 12px Arial,sans-serif;color:var(--forest);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";float:right}
+details[open] summary:after{content:"−"}
+.note{background:#f1eee5;border-left:3px solid var(--gold);padding:15px 17px;border-radius:0 10px 10px 0;color:#50564e;margin:18px 0}
+.scoregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.score{background:var(--card);border:1px solid var(--line);padding:16px;border-radius:13px}
+.score strong{display:block;font-size:17px}
+.score span{font:12px Arial,sans-serif;color:var(--muted)}
+.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);padding:12px;border:1px solid var(--line);border-radius:10px}
+.check input{accent-color:var(--forest);margin-top:4px}
+.progress{height:7px;background:#e4e6df;border-radius:99px;overflow:hidden;margin:12px 0}
+.progress>div{height:100%;width:0;background:var(--forest);transition:width .2s}
+.footer{border-top:1px solid var(--line);margin-top:45px;padding-top:18px;color:var(--muted);font-size:13px}
+.small{font:12px/1.5 Arial,sans-serif;color:var(--muted)}
+@media(max-width:700px){.grid,.scoregrid,.checklist{grid-template-columns:1fr}.hero{padding:26px 22px}.hero-mark{font-size:100px;right:10px}.wrap{padding:16px 14px 45px}}
+@media print{body{background:white}.wrap{max-width:none;padding:0}.hero{background:#edf1eb}.toolbar,nav,.actions button{display:none}.grid{grid-template-columns:1fr 1fr}.card{break-inside:avoid;box-shadow:none}.card details{display:block}.card details>*{display:block}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="eyebrow">A considered wardrobe guide · December 2026</div>
+  <h1>The Men's Cashmere Crewneck Guide</h1>
+  <p>Find a fine-knit, Quince-like crewneck with better construction and a longer useful life—without spending more than $150.</p>
+  <div class="metrics">
+    <span class="pill">Men's size: Medium</span><span class="pill">Budget: ≤ $150</span>
+    <span class="pill">Preferred: 100% cashmere</span><span class="pill">Condition: Like New</span>
+  </div>
+  <div class="hero-mark" aria-hidden="true">✳</div>
+</header>
+
+<nav aria-label="Guide sections">
+  <a href="#current">Current listings</a><a href="#brands">Brands to watch</a>
+  <a href="#ethics">Ethics explained</a><a href="#checklist">Buying checklist</a>
+</nav>
+
+<section id="current">
+<h2>Current Poshmark shortlist</h2>
+<p class="intro">Three listings previously identified as men's medium and seller-described as like new. Confirm that each is still available, and verify measurements and condition with the seller before purchasing.</p>
+<div class="toolbar">
+  <input class="search" id="search" type="search" placeholder="Search brand, color, or detail…" aria-label="Search listings">
+  <select class="filter" id="priceFilter" aria-label="Filter by price">
+    <option value="all">All prices</option><option value="under80">Under $80</option><option value="80to120">$80–$120</option><option value="over120">Over $120</option>
+  </select>
+  <select class="filter" id="brandFilter" aria-label="Filter by brand">
+    <option value="all">All brands</option><option value="Pringle">Pringle</option><option value="Vince">Vince</option>
+  </select>
+</div>
+<div class="grid" id="listingGrid">
+  <article class="card listing" data-brand="Pringle" data-price="100" data-search="pringe pringle scotland blue melange classic cashmere crewneck fine gauge">
+    <div class="card-top"><div><div class="number">01 · CURRENT LISTING</div><h3>Pringle of Scotland</h3><div class="meta">Blue melange · Classic crewneck</div></div><div class="price">$100</div></div>
+    <div class="tags"><span class="tag">100% cashmere*</span><span class="tag">Men's M*</span><span class="tag">Like New*</span></div>
+    <p><strong>Why it stands out:</strong> Heritage Scottish knitwear, a fine-gauge appearance and a classic silhouette close to the Quince reference.</p>
+    <h4>Pros</h4><ul><li>Seller describes it as 100% cashmere and like new.</li><li>Classic, understated crewneck; original care packet reportedly attached.</li><li>Good balance of price and knitwear heritage.</li></ul>
+    <h4>Cons</h4><ul><li>Blue melange is less versatile than navy, charcoal or black.</li><li>Fiber origin and certification for this particular sweater are unverified.</li></ul>
+    <details><summary>Ethical purchasing assessment</summary><p>Pringle has published an animal-derived materials policy and encourages SFA-certified cashmere. That brand-level policy does not establish that this particular sweater uses certified fiber. Buying it secondhand extends its useful life and avoids placing a new order for virgin cashmere.</p><p class="small">Ask for the composition label and any product-specific sourcing documentation.</p></details>
+    <div class="actions"><a class="btn primary" href="https://poshmark.com/listing/Pringle-of-Scotland-Classic-Round-Neck-Cashmere-Jumper-Blue-Melange-Medium-6ac62b91ebb1a519f5d2d78" target="_blank" rel="noopener">View Poshmark listing ↗</a></div>
+  </article>
+
+  <article class="card listing" data-brand="Vince" data-price="75" data-search="vince gray grey heather cashmere crewneck minimalist">
+    <div class="card-top"><div><div class="number">02 · CURRENT LISTING</div><h3>Vince</h3><div class="meta">Heather gray · Cashmere crewneck</div></div><div class="price">$75</div></div>
+    <div class="tags"><span class="tag">100% cashmere*</span><span class="tag">Men's M*</span><span class="tag">Like New*</span></div>
+    <p><strong>Why it stands out:</strong> The closest minimalist aesthetic match to Quince: clean, simple, and easy to wear.</p>
+    <h4>Pros</h4><ul><li>Seller describes it as 100% cashmere and without flaws.</li><li>Versatile gray color and simple silhouette.</li><li>Lowest-risk price point for trying the brand.</li></ul>
+    <h4>Cons</h4><ul><li>Less specialist knitwear heritage than Scottish makers.</li><li>No product-specific independent cashmere sourcing certification established.</li><li>Yarn ply and knit weight are not disclosed.</li></ul>
+    <details><summary>Ethical purchasing assessment</summary><p>The strongest ethical argument is circularity: buying an existing garment instead of creating demand for new cashmere. Do not interpret the Vince label itself as proof of responsible cashmere sourcing.</p></details>
+    <div class="actions"><a class="btn primary" href="https://poshmark.com/listing/Vince-Mens-Cashmere-Crewneck-Sweater-in-Gray-6acd4eb3ebb1a51b544a44e5" target="_blank" rel="noopener">View Poshmark listing ↗</a></div>
+  </article>
+
+  <article class="card listing" data-brand="Vince" data-price="47" data-search="vince black dark green striped cashmere crewneck">
+    <div class="card-top"><div><div class="number">03 · CURRENT LISTING</div><h3>Vince</h3><div class="meta">Black & dark green stripe · Crewneck</div></div><div class="price">$47</div></div>
+    <div class="tags"><span class="tag">100% cashmere*</span><span class="tag">Men's M*</span><span class="tag">Like New*</span></div>
+    <p><strong>Why it stands out:</strong> A low-cost way to add a cashmere layer, with a little more visual character.</p>
+    <h4>Pros</h4><ul><li>Seller describes it as 100% cashmere and like new.</li><li>Very low asking price.</li><li>Ribbed neckline, cuffs and hem.</li></ul>
+    <h4>Cons</h4><ul><li>Stripes are less versatile than a solid crewneck.</li><li>Fine gauge and knit weight need to be confirmed from photos.</li><li>Same sourcing-transparency limitations as the gray Vince.</li></ul>
+    <details><summary>Ethical purchasing assessment</summary><p>The ethical benefit is extending the life of an existing garment, not verified original fiber sourcing. At this price, condition matters: inspect for thinning, moth holes and repairs.</p></details>
+    <div class="actions"><a class="btn primary" href="https://poshmark.com/listing/Vince-Mens-Cashmere-Striped-Crewneck-Sweater-Size-M-6b15c81f24cc87c306a93746" target="_blank" rel="noopener">View Poshmark listing ↗</a></div>
+  </article>
+</div>
+<p id="empty" class="note" hidden>No listings match those filters. Try changing the brand or price filter.</p>
+<p class="small">*Size, condition and fiber composition are seller-reported listing details, not independently authenticated. Prices and availability may change.</p>
+</section>
+
+<section id="brands">
+<h2>Brands worth saving searches for</h2>
+<p class="intro">These are target brands, not confirmed active listings in the required size and condition. Search Poshmark and compare each garment's label, measurements and condition.</p>
+<div class="grid">
+  <article class="card">
+    <div class="number">WATCHLIST 01</div><h3>Johnstons of Elgin</h3><div class="meta">Target: $75–$150 · Lightweight 2-ply crewneck</div>
+    <p>Scottish cashmere mill with substantial in-house manufacturing expertise.</p>
+    <h4>Pros</h4><ul><li>Excellent reputation for cashmere construction.</li><li>Classic fine-knit styles; look for Rory or Reuben crewnecks.</li><li>Reports sourcing all cashmere from SFA-certified suppliers.</li></ul>
+    <h4>Cons</h4><ul><li>Often expensive even secondhand.</li><li>Style, weight and sizing vary across seasons.</li></ul>
+    <details><summary>Why it's a stronger ethical candidate</summary><p>Johnstons reports sourcing cashmere from SFA-certified suppliers. SFA's framework addresses animal welfare, grassland management, biodiversity, herder livelihoods and traceability. Verify the relevant product and sourcing period rather than assuming every older garment is covered.</p></details>
+    <div class="actions"><a class="btn primary" href="https://poshmark.com/search?query=Johnstons%20of%20Elgin%20mens%20cashmere%20crewneck" target="_blank" rel="noopener">Search Poshmark ↗</a></div>
+  </article>
+  <article class="card">
+    <div class="number">WATCHLIST 02</div><h3>William Lockie</h3><div class="meta">Target: $50–$125 · Oxton crewneck</div>
+    <p>Scottish family-run knitwear manufacturer, established in 1874.</p>
+    <h4>Pros</h4><ul><li>Traditional knitwear manufacturing expertise.</li><li>Oxton is a useful style name to search.</li><li>Potentially attractive secondhand value.</li></ul>
+    <h4>Cons</h4><ul><li>Listings can be harder to identify.</li><li>Some styles are heavier than the desired Quince-like knit.</li><li>Product-specific fiber sourcing needs verification.</li></ul>
+    <details><summary>Why it's worth considering ethically</summary><p>The case is principally durability, repairability and reuse—not a blanket claim of verified responsible cashmere. Ask about fiber origin and certifications for the particular garment when available.</p></details>
+    <div class="actions"><a class="btn primary" href="https://poshmark.com/search?query=William%20Lockie%20mens%20cashmere%20crewneck" target="_blank" rel="noopener">Search Poshmark ↗</a></div>
+  </article>
+  <article class="card">
+    <div class="number">WATCHLIST 03</div><h3>N.Peal</h3><div class="meta">Target: $75–$150 · Classic cashmere crewneck</div>
+    <p>Specialist cashmere brand with refined, understated designs.</p>
+    <h4>Pros</h4><ul><li>Good source for classic lightweight cashmere.</li><li>Understated colors and clean silhouettes.</li><li>Worth watching for secondhand discounts.</li></ul>
+    <h4>Cons</h4><ul><li>Often priced above budget.</li><li>Product-specific sourcing evidence should be requested.</li><li>Not every style is fine gauge.</li></ul>
+    <details><summary>Why it's worth considering ethically</summary><p>Secondhand purchase extends the useful life of a premium garment. Do not assume that a specialist cashmere label proves animal-welfare or herder-livelihood outcomes for a particular sweater.</p></details>
+    <div class="actions"><a class="btn primary" href="https://poshmark.com/search?query=N.Peal%20mens%20cashmere%20crewneck" target="_blank" rel="noopener">Search Poshmark ↗</a></div>
+  </article>
+  <article class="card">
+    <div class="number">WATCHLIST 04</div><h3>Pringle of Scotland</h3><div class="meta">Target: $75–$125 · Fine-gauge solid crewneck</div>
+    <p>Historic Scottish knitwear house with a long cashmere heritage.</p>
+    <h4>Pros</h4><ul><li>Classic styling and heritage knitwear expertise.</li><li>Potentially good secondhand availability.</li><li>Published animal-derived materials policy.</li></ul>
+    <h4>Cons</h4><ul><li>Policies and sourcing can differ by product and season.</li><li>Older labels may be difficult to trace to a supplier.</li></ul>
+    <details><summary>Why it's worth considering ethically</summary><p>Pringle's policy encourages SFA-certified cashmere and sets supplier expectations. That is useful brand-level context, but it does not prove the fiber in a specific resale item is certified.</p></details>
+    <div class="actions"><a class="btn primary" href="https://poshmark.com/search?query=Pringle%20of%20Scotland%20mens%20cashmere%20crewneck" target="_blank" rel="noopener">Search Poshmark ↗</a></div>
+  </article>
+</div>
+</section>
+
+<section id="ethics">
+<h2>How to think about the ethics</h2>
+<p class="intro">Secondhand is a meaningful purchasing choice, but it is not the same as proving that the original cashmere was responsibly sourced.</p>
+<div class="scoregrid">
+  <div class="score"><strong>Reuse first</strong><span>Secondhand extends a garment's life and avoids a new purchase.</span></div>
+  <div class="score"><strong>Verify the fiber</strong><span>Look for the original composition label and any traceability evidence.</span></div>
+  <div class="score"><strong>Separate claims</strong><span>Brand policies, third-party standards and product-level proof are not interchangeable.</span></div>
+</div>
+<div class="note"><strong>Standards are not equivalent.</strong> The Sustainable Fibre Alliance (SFA) standard addresses responsible cashmere production, including animal welfare and grassland stewardship. The Good Cashmere Standard (GCS) also focuses on cashmere production conditions. Neither should be inferred from a brand's country of manufacture or a generic “Mongolian cashmere” description.</div>
+<p><strong>Practical rule:</strong> Buy the best-condition sweater with the strongest verifiable sourcing information that fits the budget. If sourcing information is unavailable, be honest that the ethical rationale is primarily secondhand reuse.</p>
+</section>
+
+<section id="checklist">
+<h2>Before you buy: seller checklist</h2>
+<p class="intro">Tick off each item as you verify it. Your progress is saved only while this page remains open.</p>
+<div class="progress"><div id="progressBar"></div></div>
+<p class="small" id="progressText">0 of 8 checks complete</p>
+<div class="checklist" id="checks">
+  <label class="check"><input type="checkbox"> Photo of the composition label confirms 100% cashmere.</label>
+  <label class="check"><input type="checkbox"> Pit-to-pit measurement provided.</label>
+  <label class="check"><input type="checkbox"> Shoulder-to-hem length provided.</label>
+  <label class="check"><input type="checkbox"> Close-ups of elbows, underarms, cuffs and neckline.</label>
+  <label class="check"><input type="checkbox"> No moth holes, thinning, repairs or stretched seams.</label>
+  <label class="check"><input type="checkbox"> Pilling is minimal and manageable.</label>
+  <label class="check"><input type="checkbox"> Seller confirms washing and dry-cleaning history.</label>
+  <label class="check"><input type="checkbox"> Final price, shipping and return terms are acceptable.</label>
+</div>
+<h3 style="margin-top:28px">Message to send a seller</h3>
+<div class="note" id="sellerMessage">Hi! I'm interested in this sweater. Could you please share a photo of the fiber-content label, pit-to-pit and shoulder-to-hem measurements, and close-up photos of the elbows, underarms, cuffs and neckline? Are there any holes, thinning, repairs or areas of significant pilling? Also, has it been washed or dry-cleaned? Thank you!</div>
+<button class="btn secondary" id="copyMessage" type="button">Copy seller questions</button>
+</section>
+
+<footer class="footer">
+  <strong>Shopping note</strong><br>
+  Listing links and details reflect a prior search snapshot and may no longer be active. Seller descriptions are not independent verification. Prices exclude shipping and tax. This guide is a practical buying aid, not a certification audit.
+</footer>
+</div>
+<script>
+const search=document.getElementById('search');
+const priceFilter=document.getElementById('priceFilter');
+const brandFilter=document.getElementById('brandFilter');
+const cards=[...document.querySelectorAll('.listing')];
+function filterCards(){
+  const q=search.value.trim().toLowerCase(), p=priceFilter.value, b=brandFilter.value;
+  let shown=0;
+  cards.forEach(c=>{
+    const price=Number(c.dataset.price);
+    const priceOK=p==='all'||(p==='under80'&&price<80)||(p==='80to120'&&price>=80&&price<=120)||(p==='over120'&&price>120);
+    const brandOK=b==='all'||c.dataset.brand===b;
+    const textOK=c.dataset.search.includes(q)||c.innerText.toLowerCase().includes(q);
+    c.hidden=!(priceOK&&brandOK&&textOK); if(!c.hidden)shown++;
+  });
+  document.getElementById('empty').hidden=shown!==0;
+}
+[search,priceFilter,brandFilter].forEach(el=>el.addEventListener('input',filterCards));
+const checks=[...document.querySelectorAll('#checks input')];
+function updateProgress(){
+  const n=checks.filter(c=>c.checked).length;
+  document.getElementById('progressBar').style.width=(n/checks.length*100)+'%';
+  document.getElementById('progressText').textContent=`${n} of ${checks.length} checks complete`;
+}
+checks.forEach(c=>c.addEventListener('change',updateProgress));
+document.getElementById('copyMessage').addEventListener('click',async()=>{
+  const text=document.getElementById('sellerMessage').innerText;
+  const btn=document.getElementById('copyMessage');
+  try{await navigator.clipboard.writeText(text);btn.textContent='Copied';}
+  catch(e){btn.textContent='Select and copy the message';}
+});
+</script>
+</body>
+</html>
